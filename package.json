@@ -28,7 +28,7 @@
     "oxlint-tsgolint": "^0.11.1",
     "svelte": "^5.46.4",
     "svelte-check": "^4.3.5",
-    "vite": "^7.3.1",
+    "vite": "^7.3.2",
     "vitest": "^4.0.17"
   },
   "packageManager": "pnpm@10.28.1"
